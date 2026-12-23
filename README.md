@@ -1,4 +1,3 @@
-# MoSEL-reps
 # MoSEL: Monitoring of Structures with Embedded Learning
  
 MoSEL is an AI-based trend prediction model for **NESHA** (Network Embedded System for Structural Health Analysis), a low-cost ESP32 structural health monitoring prototype. NESHA reacts when its Composite Strain Index (CSI) crosses a threshold. MoSEL looks at the last few readings and predicts the CSI a few readings ahead, so a Warning or Danger can be flagged before the threshold is crossed.
